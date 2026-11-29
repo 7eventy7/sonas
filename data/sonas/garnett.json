@@ -1,0 +1,310 @@
+{
+  "slug": "garnett",
+  "fullName": "Garnett Sjöberg",
+  "nickname": "G",
+  "dateOfBirth": "2001-01-03",
+  "nationality": "United States of America",
+  "species": "White German Shepherd",
+  "identifiers": "Spotted Pawpads",
+  "palette": [
+    {
+      "name": "Fur Color",
+      "color": "#e6e5e2"
+    },
+    {
+      "name": "Nose Color",
+      "color": "#353535"
+    },
+    {
+      "name": "Eye Color",
+      "color": "#442b1e"
+    },
+    {
+      "name": "Paw Color",
+      "color": "#dab0b8"
+    },
+    {
+      "name": "Spots Color",
+      "color": "#373737"
+    },
+    {
+      "name": "Tongue Color",
+      "color": "#885567"
+    }
+  ],
+  "gender": "Male",
+  "pronouns": "He/Him",
+  "orientation": "Bisexual",
+  "personalityType": "ENTP-T",
+  "temperament": "Assertive",
+  "tagline": "Skam den som ger sig",
+  "alignment": "Chaotic Good",
+  "religion": "Pastafarianism",
+  "height": "6ft 1in",
+  "weight": "140 lb",
+  "shortDescription": "An analytical creative who enjoys exploring new interests, sharing quiet moments, making people laugh, and finding joy in life's little things.",
+  "speech": "woof!",
+  "avatar": "images/garnett/avatar.webp",
+  "menuIcon": "images/garnett/menu.webp",
+  "theme": {
+    "primaryColor": "#033a8b",
+    "accentColor": "#62a0ea",
+    "pattern": "waves",
+    "patternIntensity": 0.45,
+    "patternScale": 0.51
+  },
+  "reference": {
+    "images": [
+      {
+        "file": "images/garnett/img-3d94b553.webp",
+        "thumb": "images/garnett/img-3d94b553-thumb.webp",
+        "alt": "Winter Wear",
+        "caption": "Winter Wear",
+        "artistName": "Nicolexv",
+        "artistUrl": "https://www.deviantart.com/nicolexv",
+        "mature": false,
+        "selfmade": false,
+        "width": 2400,
+        "height": 1231,
+        "thumbWidth": 480,
+        "thumbHeight": 246
+      },
+      {
+        "file": "images/garnett/img-d75416ff.webp",
+        "thumb": "images/garnett/img-d75416ff-thumb.webp",
+        "alt": "Boxer Briefs",
+        "caption": "Boxer Briefs",
+        "artistName": "Nicolexv",
+        "artistUrl": "https://www.deviantart.com/nicolexv",
+        "mature": false,
+        "selfmade": false,
+        "width": 2400,
+        "height": 1231,
+        "thumbWidth": 480,
+        "thumbHeight": 246
+      }
+    ]
+  },
+  "canonical": {
+    "images": [
+      {
+        "file": "images/garnett/img-e89633fc.webp",
+        "thumb": "images/garnett/img-e89633fc-thumb.webp",
+        "alt": "The Art of Looking Away",
+        "caption": "The Art of Looking Away",
+        "artistName": "7eventy7",
+        "artistUrl": "https://7eventy7.github.io/",
+        "mature": false,
+        "selfmade": true,
+        "width": 2048,
+        "height": 2048,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-0b3a0c3c.webp",
+        "thumb": "images/garnett/img-0b3a0c3c-thumb.webp",
+        "alt": "Soft Spots",
+        "caption": "Soft Spots",
+        "artistName": "LadyGhostDuchess",
+        "artistUrl": "https://vgen.co/LadyGhostDuchess",
+        "mature": false,
+        "selfmade": false,
+        "width": 2000,
+        "height": 2000,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-b71b6689.webp",
+        "thumb": "images/garnett/img-b71b6689-thumb.webp",
+        "alt": "The World Can Wait",
+        "caption": "The World Can Wait",
+        "artistName": "Msmrvry",
+        "artistUrl": "https://discord.com/users/1284045054360551478",
+        "mature": false,
+        "selfmade": false,
+        "width": 2400,
+        "height": 2400,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-dd1d0eb4.webp",
+        "thumb": "images/garnett/img-dd1d0eb4-thumb.webp",
+        "alt": "A Little While Longer",
+        "caption": "A Little While Longer",
+        "artistName": "Braden Jones",
+        "artistUrl": "https://bradenjones.carrd.co/",
+        "mature": false,
+        "selfmade": false,
+        "width": 2048,
+        "height": 2048,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-1f9f1290.webp",
+        "thumb": "images/garnett/img-1f9f1290-thumb.webp",
+        "alt": "The Cold Floor",
+        "caption": "The Cold Floor",
+        "artistName": "Yeohunoo",
+        "artistUrl": "https://vgen.co/yeohunoo",
+        "mature": false,
+        "selfmade": false,
+        "width": 2360,
+        "height": 1640,
+        "thumbWidth": 480,
+        "thumbHeight": 334
+      }
+    ]
+  },
+  "alternative": {
+    "images": [
+      {
+        "file": "images/garnett/img-e22b1855.webp",
+        "thumb": "images/garnett/img-e22b1855-thumb.webp",
+        "alt": "Quite The Character",
+        "caption": "Quite The Character",
+        "artistName": "Zahara",
+        "artistUrl": "https://vgen.co/zaharabhi",
+        "mature": false,
+        "selfmade": false,
+        "width": 1920,
+        "height": 2400,
+        "thumbWidth": 480,
+        "thumbHeight": 600
+      },
+      {
+        "file": "images/garnett/img-d16702cc.webp",
+        "thumb": "images/garnett/img-d16702cc-thumb.webp",
+        "alt": "Flattery Gets You Everywhere",
+        "caption": "Flattery Gets You Everywhere",
+        "artistName": "YokaiPaws",
+        "artistUrl": "https://www.furaffinity.net/user/yokaipaws",
+        "mature": false,
+        "selfmade": false,
+        "width": 1926,
+        "height": 1963,
+        "thumbWidth": 480,
+        "thumbHeight": 489
+      },
+      {
+        "file": "images/garnett/img-2ab1129b.webp",
+        "thumb": "images/garnett/img-2ab1129b-thumb.webp",
+        "alt": "One Brain Cell Left",
+        "caption": "One Brain Cell Left",
+        "artistName": "RaccoonLarry",
+        "artistUrl": "https://x.com/RaccoonLarry",
+        "mature": false,
+        "selfmade": false,
+        "width": 1536,
+        "height": 1536,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-63d312c3.webp",
+        "thumb": "images/garnett/img-63d312c3-thumb.webp",
+        "alt": "Last Light of Day",
+        "caption": "Last Light of Day",
+        "artistName": "WarmTinted",
+        "artistUrl": "https://discord.com/users/1524954061806374976",
+        "mature": false,
+        "selfmade": false,
+        "width": 1048,
+        "height": 1048,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-4390ed9f.webp",
+        "thumb": "images/garnett/img-4390ed9f-thumb.webp",
+        "alt": "Inside Voice",
+        "caption": "Inside Voice",
+        "artistName": "Shen",
+        "artistUrl": "https://www.furaffinity.net/user/murmeruem",
+        "mature": false,
+        "selfmade": false,
+        "width": 2160,
+        "height": 2160,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      }
+    ]
+  },
+  "pixelated": {
+    "images": [
+      {
+        "file": "images/garnett/img-754e9b60.webp",
+        "thumb": "images/garnett/img-754e9b60-thumb.webp",
+        "alt": "A Tiny Study",
+        "caption": "A Tiny Study",
+        "artistName": "7eventy7",
+        "artistUrl": "https://7eventy7.github.io/",
+        "mature": false,
+        "selfmade": false,
+        "width": 2048,
+        "height": 2048,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-37b11bae.webp",
+        "thumb": "images/garnett/img-37b11bae-thumb.webp",
+        "alt": "Between The Noise",
+        "caption": "Between The Noise",
+        "artistName": "7eventy7",
+        "artistUrl": "https://7eventy7.github.io/",
+        "mature": false,
+        "selfmade": true,
+        "width": 2048,
+        "height": 2048,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-8365ca70.webp",
+        "thumb": "images/garnett/img-8365ca70-thumb.webp",
+        "alt": "A Little Piece",
+        "caption": "A Little Piece",
+        "artistName": "7eventy7",
+        "artistUrl": "https://7eventy7.github.io/",
+        "mature": false,
+        "selfmade": true,
+        "width": 2048,
+        "height": 2048,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-1f4d91de.webp",
+        "thumb": "images/garnett/img-1f4d91de-thumb.webp",
+        "alt": "Devious Lick",
+        "caption": "Devious Lick",
+        "artistName": "7eventy7",
+        "artistUrl": "https://7eventy7.github.io/",
+        "mature": false,
+        "selfmade": true,
+        "width": 1646,
+        "height": 1646,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      },
+      {
+        "file": "images/garnett/img-e3310abe.webp",
+        "thumb": "images/garnett/img-e3310abe-thumb.webp",
+        "alt": "I Promise I'm Listening",
+        "caption": "I Promise I'm Listening",
+        "artistName": "7eventy7",
+        "artistUrl": "https://7eventy7.github.io/",
+        "mature": false,
+        "selfmade": true,
+        "width": 2048,
+        "height": 2048,
+        "thumbWidth": 480,
+        "thumbHeight": 480
+      }
+    ]
+  }
+}
