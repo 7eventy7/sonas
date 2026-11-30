@@ -48,8 +48,8 @@
   "weight": "130 lb",
   "shortDescription": "An analytical creative who enjoys exploring new interests, sharing quiet moments, making people laugh, and finding joy in life's little things.",
   "speech": "woof!",
-  "avatar": "chars/garnett/images/avatar.webp",
-  "menuIcon": "chars/garnett/images/menu.webp",
+  "avatar": "garnett/images/avatar.webp",
+  "menuIcon": "garnett/images/menu.webp",
   "theme": {
     "primaryColor": "#033a8b",
     "accentColor": "#62a0ea",
@@ -60,8 +60,8 @@
   "reference": {
     "images": [
       {
-        "file": "chars/garnett/images/img-3d94b553.webp",
-        "thumb": "chars/garnett/images/img-3d94b553-thumb.webp",
+        "file": "garnett/images/img-3d94b553.webp",
+        "thumb": "garnett/images/img-3d94b553-thumb.webp",
         "alt": "Winter Wear",
         "caption": "Winter Wear",
         "artistName": "Nicolexv",
@@ -74,8 +74,8 @@
         "thumbHeight": 246
       },
       {
-        "file": "chars/garnett/images/img-d75416ff.webp",
-        "thumb": "chars/garnett/images/img-d75416ff-thumb.webp",
+        "file": "garnett/images/img-d75416ff.webp",
+        "thumb": "garnett/images/img-d75416ff-thumb.webp",
         "alt": "Boxer Briefs",
         "caption": "Boxer Briefs",
         "artistName": "Nicolexv",
@@ -92,8 +92,8 @@
   "canonical": {
     "images": [
       {
-        "file": "chars/garnett/images/img-e89633fc.webp",
-        "thumb": "chars/garnett/images/img-e89633fc-thumb.webp",
+        "file": "garnett/images/img-e89633fc.webp",
+        "thumb": "garnett/images/img-e89633fc-thumb.webp",
         "alt": "The Art of Looking Away",
         "caption": "The Art of Looking Away",
         "artistName": "7eventy7",
@@ -106,8 +106,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-0b3a0c3c.webp",
-        "thumb": "chars/garnett/images/img-0b3a0c3c-thumb.webp",
+        "file": "garnett/images/img-0b3a0c3c.webp",
+        "thumb": "garnett/images/img-0b3a0c3c-thumb.webp",
         "alt": "Soft Spots",
         "caption": "Soft Spots",
         "artistName": "LadyGhostDuchess",
@@ -120,8 +120,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-b71b6689.webp",
-        "thumb": "chars/garnett/images/img-b71b6689-thumb.webp",
+        "file": "garnett/images/img-b71b6689.webp",
+        "thumb": "garnett/images/img-b71b6689-thumb.webp",
         "alt": "The World Can Wait",
         "caption": "The World Can Wait",
         "artistName": "Msmrvry",
@@ -134,8 +134,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-dd1d0eb4.webp",
-        "thumb": "chars/garnett/images/img-dd1d0eb4-thumb.webp",
+        "file": "garnett/images/img-dd1d0eb4.webp",
+        "thumb": "garnett/images/img-dd1d0eb4-thumb.webp",
         "alt": "A Little While Longer",
         "caption": "A Little While Longer",
         "artistName": "Braden Jones",
@@ -148,8 +148,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-1f9f1290.webp",
-        "thumb": "chars/garnett/images/img-1f9f1290-thumb.webp",
+        "file": "garnett/images/img-1f9f1290.webp",
+        "thumb": "garnett/images/img-1f9f1290-thumb.webp",
         "alt": "The Cold Floor",
         "caption": "The Cold Floor",
         "artistName": "Yeohunoo",
@@ -166,8 +166,8 @@
   "alternative": {
     "images": [
       {
-        "file": "chars/garnett/images/img-e22b1855.webp",
-        "thumb": "chars/garnett/images/img-e22b1855-thumb.webp",
+        "file": "garnett/images/img-e22b1855.webp",
+        "thumb": "garnett/images/img-e22b1855-thumb.webp",
         "alt": "Quite The Character",
         "caption": "Quite The Character",
         "artistName": "Zahara",
@@ -180,8 +180,8 @@
         "thumbHeight": 600
       },
       {
-        "file": "chars/garnett/images/img-d16702cc.webp",
-        "thumb": "chars/garnett/images/img-d16702cc-thumb.webp",
+        "file": "garnett/images/img-d16702cc.webp",
+        "thumb": "garnett/images/img-d16702cc-thumb.webp",
         "alt": "Flattery Gets You Everywhere",
         "caption": "Flattery Gets You Everywhere",
         "artistName": "YokaiPaws",
@@ -194,8 +194,8 @@
         "thumbHeight": 489
       },
       {
-        "file": "chars/garnett/images/img-2ab1129b.webp",
-        "thumb": "chars/garnett/images/img-2ab1129b-thumb.webp",
+        "file": "garnett/images/img-2ab1129b.webp",
+        "thumb": "garnett/images/img-2ab1129b-thumb.webp",
         "alt": "One Brain Cell Left",
         "caption": "One Brain Cell Left",
         "artistName": "RaccoonLarry",
@@ -208,8 +208,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-63d312c3.webp",
-        "thumb": "chars/garnett/images/img-63d312c3-thumb.webp",
+        "file": "garnett/images/img-63d312c3.webp",
+        "thumb": "garnett/images/img-63d312c3-thumb.webp",
         "alt": "Last Light of Day",
         "caption": "Last Light of Day",
         "artistName": "WarmTinted",
@@ -222,8 +222,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-4390ed9f.webp",
-        "thumb": "chars/garnett/images/img-4390ed9f-thumb.webp",
+        "file": "garnett/images/img-4390ed9f.webp",
+        "thumb": "garnett/images/img-4390ed9f-thumb.webp",
         "alt": "Inside Voice",
         "caption": "Inside Voice",
         "artistName": "Shen",
@@ -240,8 +240,8 @@
   "pixelated": {
     "images": [
       {
-        "file": "chars/garnett/images/img-754e9b60.webp",
-        "thumb": "chars/garnett/images/img-754e9b60-thumb.webp",
+        "file": "garnett/images/img-754e9b60.webp",
+        "thumb": "garnett/images/img-754e9b60-thumb.webp",
         "alt": "A Tiny Study",
         "caption": "A Tiny Study",
         "artistName": "7eventy7",
@@ -254,8 +254,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-37b11bae.webp",
-        "thumb": "chars/garnett/images/img-37b11bae-thumb.webp",
+        "file": "garnett/images/img-37b11bae.webp",
+        "thumb": "garnett/images/img-37b11bae-thumb.webp",
         "alt": "Between The Noise",
         "caption": "Between The Noise",
         "artistName": "7eventy7",
@@ -268,8 +268,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-8365ca70.webp",
-        "thumb": "chars/garnett/images/img-8365ca70-thumb.webp",
+        "file": "garnett/images/img-8365ca70.webp",
+        "thumb": "garnett/images/img-8365ca70-thumb.webp",
         "alt": "A Little Piece",
         "caption": "A Little Piece",
         "artistName": "7eventy7",
@@ -282,8 +282,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-1f4d91de.webp",
-        "thumb": "chars/garnett/images/img-1f4d91de-thumb.webp",
+        "file": "garnett/images/img-1f4d91de.webp",
+        "thumb": "garnett/images/img-1f4d91de-thumb.webp",
         "alt": "Devious Lick",
         "caption": "Devious Lick",
         "artistName": "7eventy7",
@@ -296,8 +296,8 @@
         "thumbHeight": 480
       },
       {
-        "file": "chars/garnett/images/img-e3310abe.webp",
-        "thumb": "chars/garnett/images/img-e3310abe-thumb.webp",
+        "file": "garnett/images/img-e3310abe.webp",
+        "thumb": "garnett/images/img-e3310abe-thumb.webp",
         "alt": "I Promise I'm Listening",
         "caption": "I Promise I'm Listening",
         "artistName": "7eventy7",

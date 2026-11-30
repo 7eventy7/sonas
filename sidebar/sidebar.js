@@ -42,6 +42,30 @@
     return link;
   }
 
+  // Small screens: the rail starts collapsed; this arrow tab opens/closes it.
+  function buildToggle(nav) {
+    var btn = el("button", "sidebar-toggle", {
+      type: "button",
+      "aria-label": "Toggle navigation",
+      "aria-expanded": "false"
+    });
+    btn.appendChild(el("span", "sidebar-arrow", { "aria-hidden": "true" }));
+    function set(open) {
+      nav.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    btn.addEventListener("click", function () {
+      set(!nav.classList.contains("is-open"));
+    });
+    document.addEventListener("click", function (e) {
+      if (nav.classList.contains("is-open") && !nav.contains(e.target)) set(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) set(false);
+    });
+    return btn;
+  }
+
   function mount(target, config) {
     if (!target) return null;
     var sections = (config && config.sections) || [];
@@ -59,6 +83,8 @@
       });
       nav.appendChild(set);
     });
+
+    nav.appendChild(buildToggle(nav));
 
     if (nav !== target) target.appendChild(nav);
     return nav;
