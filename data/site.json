@@ -1,8 +1,21 @@
 {
-  "title": "Fursonas",
-  "description": "A gallery of original characters.",
+  "title": "My Fursonas",
+  "tagline": "A collection of all my original characters!",
+  "description": "",
+  "menuIcon": "",
+  "theme": {
+    "primaryColor": "#242429",
+    "accentColor": "#77767b",
+    "pattern": "grid",
+    "patternIntensity": 0.22,
+    "patternScale": 1.0
+  },
   "baseUrl": "https://7eventy7.github.io/sonas",
+  "selfmadeArtist": "7eventy7",
+  "selfmadeUrl": "https://7eventy7.github.io/",
   "order": [
-    "garnett"
-  ]
+    "garnett",
+    "love"
+  ],
+  "outputDir": ""
 }
