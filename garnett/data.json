@@ -60,6 +60,7 @@
   "reference": {
     "images": [
       {
+        "type": "image",
         "file": "garnett/images/img-3d94b553.webp",
         "thumb": "garnett/images/img-3d94b553-thumb.webp",
         "alt": "Winter Wear",
@@ -74,6 +75,7 @@
         "thumbHeight": 246
       },
       {
+        "type": "image",
         "file": "garnett/images/img-d75416ff.webp",
         "thumb": "garnett/images/img-d75416ff-thumb.webp",
         "alt": "Boxer Briefs",
@@ -92,6 +94,7 @@
   "canonical": {
     "images": [
       {
+        "type": "image",
         "file": "garnett/images/img-e89633fc.webp",
         "thumb": "garnett/images/img-e89633fc-thumb.webp",
         "alt": "The Art of Looking Away",
@@ -106,6 +109,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-0b3a0c3c.webp",
         "thumb": "garnett/images/img-0b3a0c3c-thumb.webp",
         "alt": "Soft Spots",
@@ -120,6 +124,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-b71b6689.webp",
         "thumb": "garnett/images/img-b71b6689-thumb.webp",
         "alt": "The World Can Wait",
@@ -134,6 +139,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-dd1d0eb4.webp",
         "thumb": "garnett/images/img-dd1d0eb4-thumb.webp",
         "alt": "A Little While Longer",
@@ -148,6 +154,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-1f9f1290.webp",
         "thumb": "garnett/images/img-1f9f1290-thumb.webp",
         "alt": "The Cold Floor",
@@ -160,12 +167,28 @@
         "height": 1640,
         "thumbWidth": 480,
         "thumbHeight": 334
+      },
+      {
+        "type": "video",
+        "file": "garnett/images/img-7cd1a382.mov",
+        "thumb": "garnett/images/img-7cd1a382-thumb.webp",
+        "alt": "A River Runs Thru",
+        "caption": "A River Runs Thru",
+        "artistName": "Shbeebie",
+        "artistUrl": "https://www.tiktok.com/@shbeebie?_r=1&_t=ZS-98tIimoWy87",
+        "mature": false,
+        "selfmade": false,
+        "width": 484,
+        "height": 640,
+        "thumbWidth": 480,
+        "thumbHeight": 635
       }
     ]
   },
   "alternative": {
     "images": [
       {
+        "type": "image",
         "file": "garnett/images/img-e22b1855.webp",
         "thumb": "garnett/images/img-e22b1855-thumb.webp",
         "alt": "Quite The Character",
@@ -180,6 +203,7 @@
         "thumbHeight": 600
       },
       {
+        "type": "image",
         "file": "garnett/images/img-d16702cc.webp",
         "thumb": "garnett/images/img-d16702cc-thumb.webp",
         "alt": "Flattery Gets You Everywhere",
@@ -194,6 +218,7 @@
         "thumbHeight": 489
       },
       {
+        "type": "image",
         "file": "garnett/images/img-2ab1129b.webp",
         "thumb": "garnett/images/img-2ab1129b-thumb.webp",
         "alt": "One Brain Cell Left",
@@ -208,6 +233,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-63d312c3.webp",
         "thumb": "garnett/images/img-63d312c3-thumb.webp",
         "alt": "Last Light of Day",
@@ -222,6 +248,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-4390ed9f.webp",
         "thumb": "garnett/images/img-4390ed9f-thumb.webp",
         "alt": "Inside Voice",
@@ -234,12 +261,28 @@
         "height": 2160,
         "thumbWidth": 480,
         "thumbHeight": 480
+      },
+      {
+        "type": "image",
+        "file": "garnett/images/img-7dcf6f14.webp",
+        "thumb": "garnett/images/img-7dcf6f14-thumb.webp",
+        "alt": "The Silliest Goober Around Them Parts",
+        "caption": "The Silliest Goober Around Them Parts",
+        "artistName": "Quazookle",
+        "artistUrl": "https://www.instagram.com/quazookle?jplx=MW8zb3huYTNxbjk2Mg==",
+        "mature": false,
+        "selfmade": false,
+        "width": 2343,
+        "height": 2400,
+        "thumbWidth": 480,
+        "thumbHeight": 492
       }
     ]
   },
   "pixelated": {
     "images": [
       {
+        "type": "image",
         "file": "garnett/images/img-754e9b60.webp",
         "thumb": "garnett/images/img-754e9b60-thumb.webp",
         "alt": "A Tiny Study",
@@ -254,6 +297,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-37b11bae.webp",
         "thumb": "garnett/images/img-37b11bae-thumb.webp",
         "alt": "Between The Noise",
@@ -268,6 +312,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-8365ca70.webp",
         "thumb": "garnett/images/img-8365ca70-thumb.webp",
         "alt": "A Little Piece",
@@ -282,6 +327,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-1f4d91de.webp",
         "thumb": "garnett/images/img-1f4d91de-thumb.webp",
         "alt": "Devious Lick",
@@ -296,6 +342,7 @@
         "thumbHeight": 480
       },
       {
+        "type": "image",
         "file": "garnett/images/img-e3310abe.webp",
         "thumb": "garnett/images/img-e3310abe-thumb.webp",
         "alt": "I Promise I'm Listening",
