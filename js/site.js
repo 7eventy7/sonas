@@ -62,6 +62,41 @@
     if (sign) node.textContent = sign;
   });
 
+  function fitTagline(line) {
+    if (!line.dataset.fitMax) line.dataset.fitMax = getComputedStyle(line).fontSize;
+    line.style.fontSize = line.dataset.fitMax;
+    var limit = line.clientWidth;
+    if (!limit) return;
+    var size = parseFloat(line.dataset.fitMax);
+    var steps = 0;
+    while (line.scrollWidth > limit + 1 && size > 11 && steps < 40) {
+      size = Math.round(size * 0.96);
+      line.style.fontSize = size + "px";
+      steps += 1;
+    }
+  }
+  function fitTaglines() {
+    document.querySelectorAll(".tagline").forEach(fitTagline);
+  }
+  fitTaglines();
+  window.addEventListener("resize", fitTaglines);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTaglines);
+
+  document.querySelectorAll(".tagline[data-hover]").forEach(function (line) {
+    var hover = (line.getAttribute("data-hover") || "").trim();
+    var span = line.querySelector("span");
+    if (!hover || !span) return;
+    var original = span.textContent;
+    line.addEventListener("pointerenter", function () {
+      span.textContent = hover;
+      fitTagline(line);
+    });
+    line.addEventListener("pointerleave", function () {
+      span.textContent = original;
+      fitTagline(line);
+    });
+  });
+
   var refSlides = Array.prototype.slice.call(document.querySelectorAll(".ref-slide"));
   var refCaptions = Array.prototype.slice.call(document.querySelectorAll(".ref-caption"));
   var refIndex = 0;
@@ -78,6 +113,31 @@
   }
   var refOutfit = document.querySelector(".ref-outfit");
   if (refOutfit) refOutfit.addEventListener("click", function () { showRef(refIndex + 1); });
+
+  document.querySelectorAll(".hero-portrait").forEach(function (portrait) {
+    var credit = portrait.querySelector(".avatar-credit");
+    var slot = portrait.querySelector(".avatar-slot");
+    if (!credit || !slot) return;
+    var timer = null;
+    function showCredit() {
+      clearTimeout(timer);
+      timer = null;
+      portrait.classList.add("is-credit");
+    }
+    function hideCreditSoon() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        portrait.classList.remove("is-credit");
+        timer = null;
+      }, 5000);
+    }
+    slot.addEventListener("pointerenter", showCredit);
+    slot.addEventListener("pointerleave", hideCreditSoon);
+    credit.addEventListener("pointerenter", showCredit);
+    credit.addEventListener("pointerleave", hideCreditSoon);
+    credit.addEventListener("focusin", showCredit);
+    credit.addEventListener("focusout", hideCreditSoon);
+  });
 
   document.querySelectorAll(".avatar-slot").forEach(function (slot) {
     var bubble = slot.querySelector(".speech");

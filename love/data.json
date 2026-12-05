@@ -1,0 +1,129 @@
+{
+  "slug": "love",
+  "fullName": "Love Smith",
+  "visibility": "private",
+  "pronunciation": "Loo-veh Smiith",
+  "dateOfBirth": "2006-02-14",
+  "nationality": "Sweden",
+  "species": "European Fallow Dear",
+  "identifiers": "Nicked Left Ear",
+  "palette": [
+    {
+      "name": "Main Coat",
+      "color": "#c67141"
+    },
+    {
+      "name": "Inner Fur",
+      "color": "#eac9b4"
+    },
+    {
+      "name": "Fur Marks",
+      "color": "#593b26"
+    },
+    {
+      "name": "Inner Ear",
+      "color": "#ffc299"
+    },
+    {
+      "name": "Eye Color",
+      "color": "#4f2b06"
+    },
+    {
+      "name": "Nose Pigment",
+      "color": "#1f1910"
+    },
+    {
+      "name": "Tongue Tone",
+      "color": "#893d5d"
+    },
+    {
+      "name": "Hoof Wall",
+      "color": "#222222"
+    },
+    {
+      "name": "Antler Bone",
+      "color": "#b69977"
+    }
+  ],
+  "gender": "Male",
+  "pronouns": "He/Him",
+  "orientation": "Pansexual",
+  "personalityType": "ENFJ-A",
+  "temperament": "Affectionate",
+  "tagline": "Hjärtat vet alltid vägen",
+  "taglineHover": "",
+  "avatarArtist": "",
+  "avatarArtistUrl": "",
+  "alignment": "Lawful Good",
+  "religion": "Taoism",
+  "height": "145lbs",
+  "weight": "6'3\"",
+  "shortDescription": "A warmhearted, bubbly soul who loves bringing people together, making everyone feel appreciated, and making sure that nobody ever feels unloved.",
+  "speech": "bleat!",
+  "canonicalTitle": "Canonical Art",
+  "alternativeTitle": "Alternative Art",
+  "pixelatedTitle": "Pixelated Art",
+  "avatar": "love/images/avatar.webp",
+  "menuIcon": "",
+  "theme": {
+    "primaryColor": "#762d0f",
+    "accentColor": "#ffa348",
+    "pattern": "none",
+    "patternScale": 1.0,
+    "patternIntensity": 0.22,
+    "patternRotation": 0,
+    "titleFont": "rowdies",
+    "titleColor": "#ffffff",
+    "titleShadow": "#000000",
+    "bodyFont": "dm-sans",
+    "bodyColor": "#ffffff",
+    "taglineFont": "dm-sans",
+    "taglineColor": "#ffffff",
+    "taglineBackline": "#050506",
+    "labelFont": "jetbrains-mono",
+    "labelColor": "#ffffff",
+    "labelUseAccent": true,
+    "titleGlow": false,
+    "titleGlowStrength": 0.55,
+    "bodyGlow": false,
+    "bodyGlowStrength": 0.55,
+    "taglineGlow": false,
+    "taglineGlowStrength": 0.55,
+    "labelGlow": false,
+    "labelGlowStrength": 0.55
+  },
+  "reference": {
+    "title": "Reference Sheet(s)",
+    "note": "",
+    "images": []
+  },
+  "canonical": {
+    "images": []
+  },
+  "alternative": {
+    "images": []
+  },
+  "pixelated": {
+    "images": []
+  },
+  "sections": [
+    {
+      "id": "canonical",
+      "title": "Canonical Art",
+      "note": "Truest definitive character representations.",
+      "images": []
+    },
+    {
+      "id": "alternative",
+      "title": "Alternative Art",
+      "note": "Different artistic character interpretations.",
+      "images": []
+    },
+    {
+      "id": "pixelated",
+      "title": "Pixelated Art",
+      "note": "Bitmapped style character illustrations.",
+      "images": []
+    }
+  ]
+}
